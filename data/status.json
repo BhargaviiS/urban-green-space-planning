@@ -1,11 +1,11 @@
 {
-  "last_run_utc": "2026-11-23T11:27:20Z",
-  "candidate_scenes_seen": 5,
+  "last_run_utc": "2026-11-26T11:39:19Z",
+  "candidate_scenes_seen": 6,
   "source": "Sentinel-2 L2A via Earth Search (AWS public COGs)",
   "ndvi_method": "surface reflectance (L2A offset applied), SCL cloud/shadow/cirrus mask",
-  "scenes_in_history": 38,
-  "latest_scene_date": "2026-11-18",
-  "latest_scene_id": "S2B_43PGQ_20261118_0_L2A",
-  "latest_cloud_cover": 5.93146,
-  "latest_valid_fraction": 0.9809382865270122
+  "scenes_in_history": 39,
+  "latest_scene_date": "2026-11-23",
+  "latest_scene_id": "S2C_43PGQ_20261123_0_L2A",
+  "latest_cloud_cover": 0.000115,
+  "latest_valid_fraction": 0.9771070125747239
 }
