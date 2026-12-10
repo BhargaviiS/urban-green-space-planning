@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-07T12:18:07Z",
+  "last_run_utc": "2026-12-10T17:25:01Z",
   "candidate_scenes_seen": 6,
   "source": "Sentinel-2 L2A via Earth Search (AWS public COGs)",
   "ndvi_method": "surface reflectance (L2A offset applied), SCL cloud/shadow/cirrus mask",
